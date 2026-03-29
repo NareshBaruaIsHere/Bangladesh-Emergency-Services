@@ -1,0 +1,82 @@
+{
+  "stations": [
+    {
+      "id": "ps_dhaka_001",
+      "name": "Mirpur Police Station",
+      "nameInBangla": "মিরপুর থানা",
+      "address": "Mirpur 1, Dhaka 1200",
+      "phone": "+880-2-9008373",
+      "latitude": 23.8103,
+      "longitude": 90.3863,
+      "district": "Dhaka",
+      "operatingHours": "24/7"
+    },
+    {
+      "id": "ps_dhaka_002",
+      "name": "Gulshan Police Station",
+      "nameInBangla": "গুলশান থানা",
+      "address": "Gulshan 1, Dhaka 1212",
+      "phone": "+880-2-9884673",
+      "latitude": 23.8127,
+      "longitude": 90.4137,
+      "district": "Dhaka",
+      "operatingHours": "24/7"
+    },
+    {
+      "id": "ps_dhaka_003",
+      "name": "Banani Police Station",
+      "nameInBangla": "বনানী থানা",
+      "address": "Banani, Dhaka 1213",
+      "phone": "+880-2-9820005",
+      "latitude": 23.8164,
+      "longitude": 90.4125,
+      "district": "Dhaka",
+      "operatingHours": "24/7"
+    },
+    {
+      "id": "ps_dhaka_004",
+      "name": "Dhanmondi Police Station",
+      "nameInBangla": "ধানমন্ডি থানা",
+      "address": "Dhanmondi, Dhaka 1205",
+      "phone": "+880-2-9117582",
+      "latitude": 23.7640,
+      "longitude": 90.3716,
+      "district": "Dhaka",
+      "operatingHours": "24/7"
+    },
+    {
+      "id": "ps_ctg_001",
+      "name": "Halishahar Police Station",
+      "nameInBangla": "হালিশাহার থানা",
+      "address": "Halishahar, Chittagong",
+      "phone": "+880-31-657979",
+      "latitude": 22.3475,
+      "longitude": 91.8123,
+      "district": "Chittagong",
+      "operatingHours": "24/7"
+    },
+    {
+      "id": "ps_ctg_002",
+      "name": "Kotwali Police Station",
+      "nameInBangla": "কোতোয়ালী থানা",
+      "address": "Kotwali, Chittagong",
+      "phone": "+880-31-2505050",
+      "latitude": 22.3456,
+      "longitude": 91.8345,
+      "district": "Chittagong",
+      "operatingHours": "24/7"
+    },
+    {
+      "id": "ps_sylhet_001",
+      "name": "Sadar Police Station",
+      "nameInBangla": "সদর থানা",
+      "address": "Sadar, Sylhet",
+      "phone": "+880-821-717620",
+      "latitude": 24.8912,
+      "longitude": 91.8734,
+      "district": "Sylhet",
+      "operatingHours": "24/7"
+    }
+  ],
+  "lastUpdated": 1711267200000
+}
